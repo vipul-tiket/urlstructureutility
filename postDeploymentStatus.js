@@ -458,6 +458,43 @@ const urls = [
   },{
     url: "https://www.tiket.com/12-22/pesawat",
     target: "https://www.tiket.com/en-us/pesawat",
+  },
+  {
+    url: "https://www.tiket.com/gift-card",
+    target: "https://www.tiket.com/en-us/gift-card",
+  },{
+    url: "https://www.tiket.com/insurance-claim",
+    target: "https://www.tiket.com/en-us/insurance-claim",
+  },{
+    url: "https://www.tiket.com/ignis-app",
+    target: "https://www.tiket.com/ignis-app",
+  },{
+    url: "https://www.tiket.com/b2b-gateway",
+    target: "https://www.tiket.com/b2b-gateway",
+  },{
+    url: "https://www.tiket.com/next-payment",
+    target: "https://www.tiket.com/next-payment",
+  },{
+    url: "https://www.tiket.com/voucher-box",
+    target: "https://www.tiket.com/en-us/voucher-box",
+  },{
+    url: "https://www.tiket.com/blibli-affiliate",
+    target: "https://www.tiket.com/blibli-affiliate",
+  },{
+    url: "https://www.tiket.com/airport-transfer",
+    target: "https://www.tiket.com/airport-transfer",
+  },{
+    url: "https://www.tiket.com/bank-account",
+    target: "https://www.tiket.com/bank-account",
+  },{
+    url: "https://www.tiket.com/homepage-v4",
+    target: "https://www.tiket.com/homepage-v4",
+  },{
+    url: "https://www.tiket.com/next-order",
+    target: "https://www.tiket.com/next-order",
+  },{
+    url: "https://www.tiket.com/check-order",
+    target: "https://www.tiket.com/check-order",
   }
 ];
 
