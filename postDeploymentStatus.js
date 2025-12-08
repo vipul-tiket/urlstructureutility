@@ -708,6 +708,46 @@ const urls = [
     url: "https://m.tiket.com/inbox",
     target: "https://www.tiket.com/en-us/inbox",
   },
+  {
+    url: "https://www.tiket.com/homes",
+    target: "https://www.tiket.com/en-us/homes",
+  },
+  
+  {
+    url: "https://www.tiket.com/myreview",
+    target: "https://www.tiket.com/en-us/myreview",
+  },
+  {
+    url: "https://www.tiket.com/review",
+    target: "https://www.tiket.com/en-us/review",
+  },
+  {
+    url: "https://m.tiket.com/homes",
+    target: "https://www.tiket.com/en-us/homes",
+  },
+  
+  
+  {
+    url: "https://m.tiket.com/myreview",
+    target: "https://www.tiket.com/en-us/myreview",
+  },
+  {
+    url: "https://m.tiket.com/review",
+    target: "https://www.tiket.com/en-us/review",
+  },
+  {
+    url: "https://en.tiket.com/homes",
+    target: "https://www.tiket.com/en-us/homes",
+  },
+  
+  {
+    url: "https://en.tiket.com/myreview",
+    target: "https://www.tiket.com/en-us/myreview",
+  },
+  {
+    url: "https://en.tiket.com/review",
+    target: "https://www.tiket.com/en-us/review",
+  }
 ];
 
 const colors = {
