@@ -472,8 +472,8 @@ const urls = [
     url: "https://www.tiket.com/b2b-gateway",
     target: "https://www.tiket.com/b2b-gateway",
   },{
-    url: "https://www.tiket.com/next-payment",
-    target: "https://www.tiket.com/next-payment",
+    url: "https://www.tiket.com/payment",
+    target: "https://www.tiket.com/payment",
   },{
     url: "https://www.tiket.com/voucher-box",
     target: "https://www.tiket.com/en-us/voucher-box",
