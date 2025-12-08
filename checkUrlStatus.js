@@ -6,7 +6,6 @@ const puppeteer = require("puppeteer");
 // - expectedCanonical: expected canonical link URL (optional)
 // - hrefLang: expected x-default hreflang URL (optional)
 const urls = [
-  // unsupported country code
   {
     url: "https://www.tiket.com/en-au/game/top-spender",
     target: "https://www.tiket.com/en-us/game/top-spender",
@@ -126,23 +125,23 @@ const urls = [
   },
   {
     url: "https://www.tiket.com/to-do",
-    target: "https://www.tiket.com/en-us/to-do",
+    target: "https://www.tiket.com/to-do",
   },
   {
     url: "https://www.tiket.com/hotel",
-    target: "https://www.tiket.com/en-us/hotel",
+    target: "https://www.tiket.com/hotel",
   },
   {
     url: "https://www.tiket.com/pesawat",
-    target: "https://www.tiket.com/en-us/pesawat",
+    target: "https://www.tiket.com/pesawat",
   },
   {
     url: "https://www.tiket.com/kereta-api",
-    target: "https://www.tiket.com/en-us/kereta-api",
+    target: "https://www.tiket.com/kereta-api",
   },
   {
     url: "https://www.tiket.com/sewa-mobil",
-    target: "https://www.tiket.com/en-us/sewa-mobil",
+    target: "https://www.tiket.com/sewa-mobil",
   },
   {
     url: "https://en.tiket.com/en-au/game/top-spender",
@@ -263,23 +262,23 @@ const urls = [
   },
   {
     url: "https://en.tiket.com/to-do",
-    target: "https://en.tiket.com/en-us/to-do",
+    target: "https://en.tiket.com/to-do",
   },
   {
     url: "https://en.tiket.com/hotel",
-    target: "https://en.tiket.com/en-us/hotel",
+    target: "https://en.tiket.com/hotel",
   },
   {
     url: "https://en.tiket.com/pesawat",
-    target: "https://en.tiket.com/en-us/pesawat",
+    target: "https://en.tiket.com/pesawat",
   },
   {
     url: "https://en.tiket.com/kereta-api",
-    target: "https://en.tiket.com/en-us/kereta-api",
+    target: "https://en.tiket.com/kereta-api",
   },
   {
     url: "https://en.tiket.com/sewa-mobil",
-    target: "https://en.tiket.com/en-us/sewa-mobil",
+    target: "https://en.tiket.com/sewa-mobil",
   },
   {
     url: "https://m.tiket.com/en-au/game/top-spender",
@@ -400,23 +399,23 @@ const urls = [
   },
   {
     url: "https://m.tiket.com/to-do",
-    target: "https://m.tiket.com/en-us/to-do",
+    target: "https://m.tiket.com/to-do",
   },
   {
     url: "https://m.tiket.com/hotel",
-    target: "https://m.tiket.com/en-us/hotel",
+    target: "https://m.tiket.com/hotel",
   },
   {
     url: "https://m.tiket.com/pesawat",
-    target: "https://m.tiket.com/en-us/pesawat",
+    target: "https://m.tiket.com/pesawat",
   },
   {
     url: "https://m.tiket.com/kereta-api",
-    target: "https://m.tiket.com/en-us/kereta-api",
+    target: "https://m.tiket.com/kereta-api",
   },
   {
     url: "https://m.tiket.com/sewa-mobil",
-    target: "https://m.tiket.com/en-us/sewa-mobil",
+    target: "https://m.tiket.com/sewa-mobil",
   },
   {
     url: "https://m.tiket.com/easdn-au/hotel",
@@ -454,6 +453,113 @@ const urls = [
   },{
     url: "https://www.tiket.com/12-22/pesawat",
     target: "https://www.tiket.com/en-us/pesawat",
+  },
+  {
+    url: "https://www.tiket.com/gift-card",
+    target: "https://www.tiket.com/gift-card",
+  },{
+    url: "https://www.tiket.com/payment-link",
+    target: "https://www.tiket.com/payment-link",
+  },{
+    url: "https://www.tiket.com/insurance-claim",
+    target: "https://www.tiket.com/insurance-claim",
+  },{
+    url: "https://www.tiket.com/insurance-popup",
+    target: "https://www.tiket.com/insurance-popup",
+  },{
+    url: "https://www.tiket.com/to-do",
+    target: "https://www.tiket.com/to-do",
+  },{
+    url: "https://www.tiket.com/ignis-app",
+    target: "https://www.tiket.com/ignis-app",
+  },{
+    url: "https://www.tiket.com/b2b-gateway",
+    target: "https://www.tiket.com/b2b-gateway",
+  },{
+    url: "https://www.tiket.com/next-payment",
+    target: "https://www.tiket.com/next-payment",
+  },{
+    url: "https://www.tiket.com/voucher-box",
+    target: "https://www.tiket.com/voucher-box",
+  },{
+    url: "https://www.tiket.com/blibli-affiliate",
+    target: "https://www.tiket.com/blibli-affiliate",
+  },{
+    url: "https://www.tiket.com/airport-transfer",
+    target: "https://www.tiket.com/airport-transfer",
+  },{
+    url: "https://www.tiket.com/sewa-mobil",
+    target: "https://www.tiket.com/sewa-mobil",
+  },{
+    url: "https://www.tiket.com/bus-travel",
+    target: "https://www.tiket.com/bus-travel",
+  },{
+    url: "https://www.tiket.com/newbus-travel",   
+    target: "https://www.tiket.com/newbus-travel",
+  },{
+    url: "https://www.tiket.com/kereta-api",
+    target: "https://www.tiket.com/kereta-api",
+  },{
+    url: "https://www.tiket.com/bank-account",
+    target: "https://www.tiket.com/bank-account",
+  },{
+    url: "https://www.tiket.com/info-preview",
+    target: "https://www.tiket.com/info-preview",
+  },{
+    url: "https://www.tiket.com/complete-order",
+    target: "https://www.tiket.com/complete-order",
+  },{
+    url: "https://www.tiket.com/explore-preview",
+    target: "https://www.tiket.com/explore-preview",  
+  },{
+    url: "https://www.tiket.com/destination-preview",
+    target: "https://www.tiket.com/destination-preview",
+  },{
+    url: "https://www.tiket.com/homepage-v4",
+    target: "https://www.tiket.com/homepage-v4",
+  },{
+    url: "https://www.tiket.com/referral-code",
+    target: "https://www.tiket.com/referral-code",
+  },{
+    url: "https://www.tiket.com/referral-page",
+    target: "https://www.tiket.com/referral-page",
+  },{
+    url: "https://www.tiket.com/next-order",
+    target: "https://www.tiket.com/next-order",
+  },{
+    url: "https://www.tiket.com/check-order",
+    target: "https://www.tiket.com/check-order",
+  },{
+    url: "https://www.tiket.com/group-booking",
+    target: "https://www.tiket.com/group-booking",
+  },{
+    url: "https://www.tiket.com/reschedule-list",
+    target: "https://www.tiket.com/reschedule-list",
+
+  },{
+    url: "https://www.tiket.com/booking-list",
+    target: "https://www.tiket.com/booking-list",
+  },{
+    url: "https://www.tiket.com/employee-list",
+    target: "https://www.tiket.com/employee-list",
+  },{
+    url: "https://www.tiket.com/purchase-list",
+    target: "https://www.tiket.com/purchase-list",
+  },{
+    url: "https://www.tiket.com/partner-gateway",
+    target: "https://www.tiket.com/partner-gateway",
+  },{
+    url: "https://www.tiket.com/hotel-download",
+    target: "https://www.tiket.com/hotel-download",
+  },{
+    url: "https://www.tiket.com/hotel-voucher",
+    target: "https://www.tiket.com/hotel-voucher",
+  },{
+    url: "https://www.tiket.com/help-center",
+    target: "https://www.tiket.com/help-center",
+  },{
+    url: "https://www.tiket.com/my-refund",
+    target: "https://www.tiket.com/my-refund",
   }
 ];
 
