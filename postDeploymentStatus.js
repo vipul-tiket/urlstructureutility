@@ -528,6 +528,186 @@ const urls = [
     url: "https://m.tiket.com/airport-transfer",
     target: "https://www.tiket.com/en-us/airport-transfer",
   },
+  {
+    url: "https://www.tiket.com/yourorder",
+    target: "https://www.tiket.com/en-us/yourorder",
+  },
+  {
+    url: "https://www.tiket.com/wishlist",
+    target: "https://www.tiket.com/en-us/wishlist",
+  },
+  {
+    url: "https://www.tiket.com/help-center",
+    target: "https://www.tiket.com/en-us/help-center",
+  },
+  {
+    url: "https://www.tiket.com/inbox",
+    target: "https://www.tiket.com/en-us/inbox",
+  },
+  {
+    url: "https://www.tiket.com/myaccount/v2/settings/notification",
+    target: "https://www.tiket.com/en-us/myaccount/v2/settings/notification",
+  },
+  {
+    url: "https://www.tiket.com/register",
+    target: "https://www.tiket.com/en-us/register",
+  },
+  {
+    url: "https://www.tiket.com/login",
+    target: "https://www.tiket.com/en-us/login",
+  },
+  {
+    url: "https://www.tiket.com/logout",
+    target: "https://www.tiket.com/en-us/logout",
+  },
+  {
+    url: "https://www.tiket.com/myaccount",
+    target: "https://www.tiket.com/en-us/myaccount",
+  },
+  {
+    url: "https://www.tiket.com/referral-page",
+    target: "https://www.tiket.com/en-us/referral-page",
+  },
+  {
+    url: "https://www.tiket.com/share",
+    target: "https://www.tiket.com/en-us/share",
+  },
+  {
+    url: "https://www.tiket.com/form",
+    target: "https://www.tiket.com/en-us/form",
+  },
+  {
+    url: "https://www.tiket.com/rewards",
+    target: "https://www.tiket.com/en-us/rewards",
+  },
+  {
+    url: "https://www.tiket.com/mission",
+    target: "https://www.tiket.com/en-us/mission",
+  },
+  {
+    url: "https://www.tiket.com/inbox",
+    target: "https://www.tiket.com/en-us/inbox",
+  },
+  {
+    url: "https://en.tiket.com/yourorder",
+    target: "https://www.tiket.com/en-us/yourorder",
+  },
+  {
+    url: "https://en.tiket.com/wishlist",
+    target: "https://www.tiket.com/en-us/wishlist",
+  },
+  {
+    url: "https://en.tiket.com/help-center",
+    target: "https://www.tiket.com/en-us/help-center",
+  },
+  {
+    url: "https://en.tiket.com/inbox",
+    target: "https://www.tiket.com/en-us/inbox",
+  },
+  {
+    url: "https://en.tiket.com/myaccount/v2/settings/notification",
+    target: "https://www.tiket.com/en-us/myaccount/v2/settings/notification",
+  },
+  {
+    url: "https://en.tiket.com/register",
+    target: "https://www.tiket.com/en-us/register",
+  },
+  {
+    url: "https://en.tiket.com/login",
+    target: "https://www.tiket.com/en-us/login",
+  },
+  {
+    url: "https://en.tiket.com/logout",
+    target: "https://www.tiket.com/en-us/logout",
+  },
+  {
+    url: "https://en.tiket.com/myaccount",
+    target: "https://www.tiket.com/en-us/myaccount",
+  },
+  {
+    url: "https://en.tiket.com/referral-page",
+    target: "https://www.tiket.com/en-us/referral-page",
+  },
+  {
+    url: "https://en.tiket.com/share",
+    target: "https://www.tiket.com/en-us/share",
+  },
+  {
+    url: "https://en.tiket.com/form",
+    target: "https://www.tiket.com/en-us/form",
+  },
+  {
+    url: "https://en.tiket.com/rewards",
+    target: "https://www.tiket.com/en-us/rewards",
+  },
+  {
+    url: "https://en.tiket.com/mission",
+    target: "https://www.tiket.com/en-us/mission",
+  },
+  {
+    url: "https://en.tiket.com/inbox",
+    target: "https://www.tiket.com/en-us/inbox",
+  },
+  {
+    url: "https://m.tiket.com/yourorder",
+    target: "https://www.tiket.com/en-us/yourorder",
+  },
+  {
+    url: "https://m.tiket.com/wishlist",
+    target: "https://www.tiket.com/en-us/wishlist",
+  },
+  {
+    url: "https://m.tiket.com/help-center",
+    target: "https://www.tiket.com/en-us/help-center",
+  },
+  {
+    url: "https://m.tiket.com/inbox",
+    target: "https://www.tiket.com/en-us/inbox",
+  },
+  {
+    url: "https://m.tiket.com/myaccount/v2/settings/notification",
+    target: "https://www.tiket.com/en-us/myaccount/v2/settings/notification",
+  },
+  {
+    url: "https://m.tiket.com/register",
+    target: "https://www.tiket.com/en-us/register",
+  },
+  {
+    url: "https://m.tiket.com/login",
+    target: "https://www.tiket.com/en-us/login",
+  },
+  {
+    url: "https://m.tiket.com/logout",
+    target: "https://www.tiket.com/en-us/logout",
+  },
+  {
+    url: "https://m.tiket.com/myaccount",
+    target: "https://www.tiket.com/en-us/myaccount",
+  },
+  {
+    url: "https://m.tiket.com/referral-page",
+    target: "https://www.tiket.com/en-us/referral-page",
+  },
+  {
+    url: "https://m.tiket.com/share",
+    target: "https://www.tiket.com/en-us/share",
+  },
+  {
+    url: "https://m.tiket.com/form",
+    target: "https://www.tiket.com/en-us/form",
+  },
+  {
+    url: "https://m.tiket.com/rewards",
+    target: "https://www.tiket.com/en-us/rewards",
+  },
+  {
+    url: "https://m.tiket.com/mission",
+    target: "https://www.tiket.com/en-us/mission",
+  },
+  {
+    url: "https://m.tiket.com/inbox",
+    target: "https://www.tiket.com/en-us/inbox",
+  },
 ];
 
 const colors = {
