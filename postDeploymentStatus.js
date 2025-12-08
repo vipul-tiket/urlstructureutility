@@ -495,7 +495,39 @@ const urls = [
   },{
     url: "https://www.tiket.com/check-order",
     target: "https://www.tiket.com/check-order",
-  }
+  },
+  {
+    url: "https://www.tiket.com/bus-travel",
+    target: "https://www.tiket.com/en-us/bus-travel",
+  },
+  {
+    url: "https://www.tiket.com/ferry",
+    target: "https://www.tiket.com/en-us/ferry",
+  },
+  {
+    url: "https://en.tiket.com/bus-travel",
+    target: "https://www.tiket.com/en-us/bus-travel",
+  },
+  {
+    url: "https://en.tiket.com/ferry",
+    target: "https://www.tiket.com/en-us/ferry",
+  },
+  {
+    url: "https://en.tiket.com/airport-transfer",
+    target: "https://www.tiket.com/en-us/airport-transfer",
+  },
+  {
+    url: "https://m.tiket.com/bus-travel",
+    target: "https://www.tiket.com/en-us/bus-travel",
+  },
+  {
+    url: "https://m.tiket.com/ferry",
+    target: "https://www.tiket.com/en-us/ferry",
+  },
+  {
+    url: "https://m.tiket.com/airport-transfer",
+    target: "https://www.tiket.com/en-us/airport-transfer",
+  },
 ];
 
 const colors = {
