@@ -8,34 +8,34 @@ const puppeteer = require("puppeteer");
 const urls = [
   {
     url: "https://www.tiket.com/en-au/game/top-spender",
-    target: "https://www.tiket.com/en-sg/game/top-spender",
+    target: "https://www.tiket.com/en-us/game/top-spender",
     hrefLang: '',
     expectedCurrency: 'USD',
     expectedCanonical: '',
   },
   {
     url: "https://www.tiket.com/en-au/game/top-spender/leaderboard",
-    target: "https://www.tiket.com/en-sg/game/top-spender/leaderboard",
+    target: "https://www.tiket.com/en-us/game/top-spender/leaderboard",
   },
   {
     url: "https://www.tiket.com/en-au/game/berburu-tiket-murah",
-    target: "https://www.tiket.com/en-sg/game/berburu-tiket-murah",
+    target: "https://www.tiket.com/en-us/game/berburu-tiket-murah",
   },
   {
     url: "https://www.tiket.com/en-au/pesawat/maskapai",
-    target: "https://www.tiket.com/en-sg/pesawat/maskapai",
+    target: "https://www.tiket.com/en-us/pesawat/maskapai",
   },
   {
     url: "https://www.tiket.com/en-au/pesawat/rute",
-    target: "https://www.tiket.com/en-sg/pesawat/rute",
+    target: "https://www.tiket.com/en-us/pesawat/rute",
   },
   {
     url: "https://www.tiket.com/en-au/pesawat/tujuan",
-    target: "https://www.tiket.com/en-sg/pesawat/tujuan",
+    target: "https://www.tiket.com/en-us/pesawat/tujuan",
   },
   {
     url: "https://www.tiket.com/en-au/pesawat/maskapai/jetstar/tujuan",
-    target: "https://www.tiket.com/en-sg/pesawat/maskapai/jetstar/tujuan",
+    target: "https://www.tiket.com/en-us/pesawat/maskapai/jetstar/tujuan",
   },
   {
     url: "https://www.tiket.com/en-id/game/top-spender",
@@ -145,34 +145,34 @@ const urls = [
   },
   {
     url: "https://en.tiket.com/en-au/game/top-spender",
-    target: "https://en.tiket.com/en-sg/game/top-spender",
+    target: "https://en.tiket.com/en-us/game/top-spender",
     hrefLang: '',
     expectedCurrency: 'USD',
     expectedCanonical: '',
   },
   {
     url: "https://en.tiket.com/en-au/game/top-spender/leaderboard",
-    target: "https://en.tiket.com/en-sg/game/top-spender/leaderboard",
+    target: "https://en.tiket.com/en-us/game/top-spender/leaderboard",
   },
   {
     url: "https://en.tiket.com/en-au/game/berburu-tiket-murah",
-    target: "https://en.tiket.com/en-sg/game/berburu-tiket-murah",
+    target: "https://en.tiket.com/en-us/game/berburu-tiket-murah",
   },
   {
     url: "https://en.tiket.com/en-au/pesawat/maskapai",
-    target: "https://en.tiket.com/en-sg/pesawat/maskapai",
+    target: "https://en.tiket.com/en-us/pesawat/maskapai",
   },
   {
     url: "https://en.tiket.com/en-au/pesawat/rute",
-    target: "https://en.tiket.com/en-sg/pesawat/rute",
+    target: "https://en.tiket.com/en-us/pesawat/rute",
   },
   {
     url: "https://en.tiket.com/en-au/pesawat/tujuan",
-    target: "https://en.tiket.com/en-sg/pesawat/tujuan",
+    target: "https://en.tiket.com/en-us/pesawat/tujuan",
   },
   {
     url: "https://en.tiket.com/en-au/pesawat/maskapai/jetstar/tujuan",
-    target: "https://en.tiket.com/en-sg/pesawat/maskapai/jetstar/tujuan",
+    target: "https://en.tiket.com/en-us/pesawat/maskapai/jetstar/tujuan",
   },
   {
     url: "https://en.tiket.com/en-id/game/top-spender",
@@ -282,34 +282,34 @@ const urls = [
   },
   {
     url: "https://m.tiket.com/en-au/game/top-spender",
-    target: "https://m.tiket.com/en-sg/game/top-spender",
+    target: "https://m.tiket.com/en-us/game/top-spender",
     hrefLang: '',
     expectedCurrency: 'USD',
     expectedCanonical: '',
   },
   {
     url: "https://m.tiket.com/en-au/game/top-spender/leaderboard",
-    target: "https://m.tiket.com/en-sg/game/top-spender/leaderboard",
+    target: "https://m.tiket.com/en-us/game/top-spender/leaderboard",
   },
   {
     url: "https://m.tiket.com/en-au/game/berburu-tiket-murah",
-    target: "https://m.tiket.com/en-sg/game/berburu-tiket-murah",
+    target: "https://m.tiket.com/en-us/game/berburu-tiket-murah",
   },
   {
     url: "https://m.tiket.com/en-au/pesawat/maskapai",
-    target: "https://m.tiket.com/en-sg/pesawat/maskapai",
+    target: "https://m.tiket.com/en-us/pesawat/maskapai",
   },
   {
     url: "https://m.tiket.com/en-au/pesawat/rute",
-    target: "https://m.tiket.com/en-sg/pesawat/rute",
+    target: "https://m.tiket.com/en-us/pesawat/rute",
   },
   {
     url: "https://m.tiket.com/en-au/pesawat/tujuan",
-    target: "https://m.tiket.com/en-sg/pesawat/tujuan",
+    target: "https://m.tiket.com/en-us/pesawat/tujuan",
   },
   {
     url: "https://m.tiket.com/en-au/pesawat/maskapai/jetstar/tujuan",
-    target: "https://m.tiket.com/en-sg/pesawat/maskapai/jetstar/tujuan",
+    target: "https://m.tiket.com/en-us/pesawat/maskapai/jetstar/tujuan",
   },
   {
     url: "https://m.tiket.com/en-id/game/top-spender",
@@ -419,40 +419,40 @@ const urls = [
   },
   {
     url: "https://m.tiket.com/easdn-au/hotel",
-    target: "https://m.tiket.com/en-sg",
+    target: "https://m.tiket.com/en-us",
   },{
     url: "https://m.tiket.com/as-auasdsad/hotel",
-    target: "https://m.tiket.com/en-sg",
+    target: "https://m.tiket.com/en-us",
   },{
     url: "https://m.tiket.com/12-22/hotel",
-    target: "https://m.tiket.com/en-sg/hotel",
+    target: "https://m.tiket.com/en-us/hotel",
   },{
     url: "https://m.tiket.com/12-22/pesawat",
-    target: "https://m.tiket.com/en-sg/pesawat",
+    target: "https://m.tiket.com/en-us/pesawat",
   },{
     url: "https://en.tiket.com/easdn-au/hotel",
-    target: "https://en.tiket.com/en-sg",
+    target: "https://en.tiket.com/en-us",
   },{
     url: "https://en.tiket.com/as-auasdsad/hotel",
-    target: "https://en.tiket.com/en-sg",
+    target: "https://en.tiket.com/en-us",
   },{
     url: "https://en.tiket.com/12-22/hotel",
-    target: "https://en.tiket.com/en-sg/hotel",
+    target: "https://en.tiket.com/en-us/hotel",
   },{
     url: "https://en.tiket.com/12-22/pesawat",
-    target: "https://en.tiket.com/en-sg/pesawat",
+    target: "https://en.tiket.com/en-us/pesawat",
   },{
     url: "https://www.tiket.com/easdn-au/hotel",
-    target: "https://www.tiket.com/en-sg",
+    target: "https://www.tiket.com/en-us",
   },{
     url: "https://www.tiket.com/as-auasdsad/hotel",
-    target: "https://www.tiket.com/en-sg",
+    target: "https://www.tiket.com/en-us",
   },{
     url: "https://www.tiket.com/12-22/hotel",
-    target: "https://www.tiket.com/en-sg/hotel",
+    target: "https://www.tiket.com/en-us/hotel",
   },{
     url: "https://www.tiket.com/12-22/pesawat",
-    target: "https://www.tiket.com/en-sg/pesawat",
+    target: "https://www.tiket.com/en-us/pesawat",
   },
   {
     url: "https://www.tiket.com/gift-card",
@@ -560,7 +560,7 @@ const urls = [
   },{
     url: "https://www.tiket.com/my-refund",
     target: "https://www.tiket.com/my-refund",
-  }
+  },
 ];
 
 const colors = {

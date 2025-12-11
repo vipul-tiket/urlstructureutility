@@ -750,6 +750,30 @@ const urls = [
   }
 ];
 
+// const urls = [
+//     {
+//         url: "https://payment.tiket.com/next/v4?order_id=1330258685&order_hash=4F4A22FD4A27D7E66936BE8B&pagePreventInitialized=true",
+//         target: "https://payment.tiket.com/en-us/next/v4?order_id=1330258685&order_hash=4F4A22FD4A27D7E66936BE8B&pagePreventInitialized=true",
+//     },
+//     {
+//         url: "https://payment.tiket.com/en-us/next/v4?order_id=1330258685&order_hash=4F4A22FD4A27D7E66936BE8B&pagePreventInitialized=true",
+//         target: "https://payment.tiket.com/en-us/next/v4?order_id=1330258685&order_hash=4F4A22FD4A27D7E66936BE8B&pagePreventInitialized=true",
+//     },
+//     {
+//         url: "https://mpayment.tiket.com/next/v4?order_id=1330258685&order_hash=4F4A22FD4A27D7E66936BE8B&pagePreventInitialized=true",
+//         target: "https://mpayment.tiket.com/en-us/next/v4?order_id=1330258685&order_hash=4F4A22FD4A27D7E66936BE8B&pagePreventInitialized=true",
+//     },
+//     {
+//         url: "https://www.tiket.com/payment?order_id=1330258685&order_hash=4F4A22FD4A27D7E66936BE8B&pagePreventInitialized=true",
+//         target: "https://www.tiket.com/en-us/payment?order_id=1330258685&order_hash=4F4A22FD4A27D7E66936BE8B&pagePreventInitialized=true",
+//     },
+//     {
+//         url: "https://www.tiket.com/en-us/payment?order_id=1330258685&order_hash=4F4A22FD4A27D7E66936BE8B&pagePreventInitialized=true",
+//         target: "https://www.tiket.com/en-us/payment?order_id=1330258685&order_hash=4F4A22FD4A27D7E66936BE8B&pagePreventInitialized=true",
+//     },
+    
+// ];
+
 const colors = {
   reset: "\x1b[0m",
   bright: "\x1b[1m",
